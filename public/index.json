@@ -141,7 +141,7 @@
           "pi-package"
         ],
         "sortKeys": {
-          "github_stars": 8771
+          "github_stars": 8827
         },
         "category": "essentials",
         "labels": []
@@ -1072,7 +1072,7 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 772
+          "github_stars": 776
         },
         "category": "essentials",
         "labels": []
@@ -3927,12 +3927,24 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5619
+          "github_stars": 5632
         },
         "category": "essentials",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.90.0",
+          "publishTimestamp": 1796087052,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/bowenliang123/dsh-context",
+            "commit": "23b0553382765e4c179158f56d5149b127601d32"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
+        },
         {
           "version": "0.89.0",
           "publishTimestamp": 1796024090,
@@ -5971,7 +5983,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5119
+          "github_stars": 5123
         },
         "category": "capabilities",
         "labels": [
@@ -6544,7 +6556,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1308
+          "github_stars": 1309
         },
         "category": "capabilities",
         "labels": [
@@ -7795,7 +7807,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 64232,
+          "github_stars": 64361,
           "npm_weekly_downloads": 23305
         },
         "category": "capabilities",
@@ -8055,7 +8067,7 @@
           "security"
         ],
         "sortKeys": {
-          "github_stars": 2130
+          "github_stars": 2132
         },
         "category": "capabilities",
         "labels": []
@@ -8981,7 +8993,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5385
+          "github_stars": 5398
         },
         "category": "interface",
         "labels": []
@@ -9375,7 +9387,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10692,
+          "github_stars": 10697,
           "npm_weekly_downloads": 10225
         },
         "category": "interface",
@@ -9399,7 +9411,7 @@
           "architecture-diagram"
         ],
         "sortKeys": {
-          "github_stars": 101659
+          "github_stars": 101958
         },
         "category": "graphics",
         "labels": []
@@ -9407,11 +9419,11 @@
       "versions": [
         {
           "version": "1.2.0",
-          "publishTimestamp": 1795966874,
+          "publishTimestamp": 1796095090,
           "source": {
             "type": "git",
             "url": "https://github.com/tt-a1i/archify",
-            "commit": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
+            "commit": "601d044fcdd86d034e8af0f22807d086e10f3b82",
             "path": "integrations/deepseek-harness"
           }
         }
@@ -9450,7 +9462,7 @@
           "母版"
         ],
         "sortKeys": {
-          "github_stars": 67
+          "github_stars": 69
         },
         "category": "interface",
         "labels": []
@@ -9463,6 +9475,42 @@
             "type": "git",
             "url": "https://github.com/STARDUSTLC666/dsh-ppt",
             "commit": "9e1197b209058fe0c9d25b397b373b3b41a65a81"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "1.1.3",
+          "publishTimestamp": 1795881871,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/STARDUSTLC666/dsh-ppt",
+            "commit": "8b4652947936e8bedc34b2590ee49c3d75330be8"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "1.1.2",
+          "publishTimestamp": 1795880372,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/STARDUSTLC666/dsh-ppt",
+            "commit": "12ce1c2c8db955f27430278d5916d8278f392fab"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1795869581,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/STARDUSTLC666/dsh-ppt",
+            "commit": "f1ddbe404e03d9ee6483918ef3d92eed1fdc8312"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
@@ -10093,7 +10141,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 890
+          "github_stars": 927
         },
         "category": "interface",
         "labels": []
@@ -10295,7 +10343,7 @@
           "superpowers"
         ],
         "sortKeys": {
-          "github_stars": 174
+          "github_stars": 175
         },
         "category": "development",
         "labels": []
@@ -12774,7 +12822,7 @@
           "files"
         ],
         "sortKeys": {
-          "github_stars": 36
+          "github_stars": 37
         },
         "category": "development",
         "labels": []
@@ -14615,12 +14663,21 @@
           "unrestricted"
         ],
         "sortKeys": {
-          "github_stars": 13953
+          "github_stars": 14173
         },
         "category": "development",
         "labels": []
       },
       "versions": [
+        {
+          "version": "1.7.26",
+          "publishTimestamp": 1796048430,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "a4e6c518c85876791612ec31b4816d25c0ccd6ae"
+          }
+        },
         {
           "version": "1.7.25",
           "publishTimestamp": 1795875104,
@@ -15823,7 +15880,7 @@
           "scraping"
         ],
         "sortKeys": {
-          "github_stars": 9938
+          "github_stars": 10000
         },
         "category": "capabilities",
         "labels": []
@@ -15884,7 +15941,7 @@
           "agent-skill"
         ],
         "sortKeys": {
-          "github_stars": 39386
+          "github_stars": 39450
         },
         "category": "other",
         "labels": []
@@ -15944,7 +16001,7 @@
           "background"
         ],
         "sortKeys": {
-          "github_stars": 8472
+          "github_stars": 8517
         },
         "category": "fun",
         "labels": [
@@ -16157,7 +16214,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6087
+          "github_stars": 6098
         },
         "category": "capabilities",
         "labels": []
@@ -16426,7 +16483,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3149
+          "github_stars": 3158
         },
         "category": "development",
         "labels": []
@@ -16938,7 +16995,7 @@
           "supermemory"
         ],
         "sortKeys": {
-          "github_stars": 1172,
+          "github_stars": 1177,
           "npm_weekly_downloads": 33066
         },
         "category": "capabilities",
@@ -16947,6 +17004,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.5.58",
+          "publishTimestamp": 1796063367,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.5.57",
           "publishTimestamp": 1795977143,
@@ -17943,7 +18010,7 @@
           "deepseek-harness"
         ],
         "sortKeys": {
-          "github_stars": 1059
+          "github_stars": 1060
         },
         "category": "capabilities",
         "labels": [
@@ -18665,7 +18732,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1027,
+          "github_stars": 1029,
           "npm_weekly_downloads": 3024
         },
         "category": "capabilities",
@@ -18713,7 +18780,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 632
+          "github_stars": 635
         },
         "category": "development",
         "labels": []
@@ -20321,7 +20388,7 @@
           "im"
         ],
         "sortKeys": {
-          "github_stars": 636
+          "github_stars": 639
         },
         "category": "capabilities",
         "labels": []
@@ -20550,7 +20617,7 @@
           "canvas"
         ],
         "sortKeys": {
-          "github_stars": 933,
+          "github_stars": 941,
           "npm_weekly_downloads": 4929
         },
         "category": "graphics",
@@ -21654,7 +21721,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 1940,
+          "github_stars": 1915,
           "npm_weekly_downloads": 21385
         },
         "category": "graphics",
@@ -23581,7 +23648,7 @@
           "compaction"
         ],
         "sortKeys": {
-          "github_stars": 384,
+          "github_stars": 386,
           "npm_weekly_downloads": 2149
         },
         "category": "token",
@@ -23819,7 +23886,7 @@
           "conversation-history"
         ],
         "sortKeys": {
-          "github_stars": 80,
+          "github_stars": 79,
           "npm_weekly_downloads": 2613
         },
         "category": "token",
@@ -24318,6 +24385,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1796088531,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.2.1 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "1.0.2",
           "publishTimestamp": 1795498217,
@@ -25507,7 +25584,7 @@
           "渲染"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         },
         "category": "modeling",
         "labels": [
@@ -26085,7 +26162,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 1080
+          "github_stars": 1082
         },
         "category": "modeling",
         "labels": []
@@ -26403,7 +26480,7 @@
           "react"
         ],
         "sortKeys": {
-          "github_stars": 6880
+          "github_stars": 6905
         },
         "category": "fun",
         "labels": []
@@ -26923,7 +27000,7 @@
           "widget"
         ],
         "sortKeys": {
-          "github_stars": 7507
+          "github_stars": 7511
         },
         "category": "fun",
         "labels": []
@@ -27711,7 +27788,7 @@
           "sticker"
         ],
         "sortKeys": {
-          "github_stars": 611
+          "github_stars": 614
         },
         "category": "fun",
         "labels": []
@@ -27759,7 +27836,7 @@
           "editorial"
         ],
         "sortKeys": {
-          "github_stars": 747
+          "github_stars": 751
         },
         "category": "fun",
         "labels": []
@@ -28736,6 +28813,81 @@
           "github_stars": 0
         },
         "category": "development",
+        "labels": [
+          "local"
+        ]
+      }
+    },
+    {
+      "name": "aseprite-dsh",
+      "title": {
+        "en": "Aseprite",
+        "zh": "Aseprite 像素画"
+      },
+      "description": {
+        "en": "Pixel-art and animation workflows for Aseprite: fourteen guided skills (new, draw, shade, animate, rig, palette, tileset, export, …) driving a live Aseprite window through the pebbly MCP bridge, with the 63-file rulebook read on demand.",
+        "zh": "Aseprite 像素画与动画工作流：14 个引导式技能（新建、绘制、明暗、动画、绑定、调色板、图块、导出……），通过 pebbly MCP 桥直接驱动正在运行的 Aseprite，并按需读取 63 条规则手册。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDE2IDE2IiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiPgogIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iIzFkMWIyNiIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzJiMjgzNiIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNlOGU2ZjAiLz4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmY3YmIwIi8+CiAgPHJlY3QgeD0iOSIgeT0iMSIgd2lkdGg9IjYiIGhlaWdodD0iNiIgZmlsbD0iIzNhMzY0YSIvPgogIDxyZWN0IHg9IjEwIiB5PSIyIiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjN2JlMGZmIi8+CiAgPHJlY3QgeD0iMSIgeT0iOSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjYiIGZpbGw9IiMzYTM2NGEiLz4KICA8cmVjdCB4PSIyIiB5PSIxMCIgd2lkdGg9IjMiIGhlaWdodD0iNCIgZmlsbD0iI2ZmZDE2NiIvPgogIDxyZWN0IHg9IjYiIHk9IjExIiB3aWR0aD0iMyIgaGVpZ2h0PSIzIiBmaWxsPSIjOGNlOTlhIi8+CiAgPHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjYjE5N2ZjIi8+CiAgPHJlY3QgeD0iMTMiIHk9IjEyIiB3aWR0aD0iMSIgaGVpZ2h0PSIzIiBmaWxsPSIjZThlNmYwIi8+CiAgPHJlY3QgeD0iMTIiIHk9IjExIiB3aWR0aD0iMSIgaGVpZ2h0PSI0IiBmaWxsPSIjZThlNmYwIi8+CiAgPHJlY3QgeD0iMTMiIHk9IjExIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBmaWxsPSIjMWQxYjI2Ii8+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1795911156,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sinyookkkk/aseprite-dsh",
+            "commit": "b0aea0ebedd05fcdeb1c825810f2c7f86fd4056a"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.2 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795909924,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sinyookkkk/aseprite-dsh",
+            "commit": "bf3150e71788ee0e34c0789fb5afbc97886d69ed"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.2 <0.3.0"
+          }
+        }
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 0
+        },
+        "category": "graphics",
+        "labels": [
+          "local"
+        ]
+      }
+    },
+    {
+      "name": "dsh-sprites",
+      "title": "dsh-sprites",
+      "description": "H3 sprite skills and native sprite tools for DeepSeek Harness",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796038088,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sinyookkkk/dsh-sprites",
+            "commit": "a413ccbff73736c096866ef9b9acc02c1f9cde58"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.2 <0.3.0"
+          }
+        }
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 0
+        },
+        "category": "graphics",
         "labels": [
           "local"
         ]
