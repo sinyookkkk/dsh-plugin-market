@@ -141,7 +141,7 @@
           "pi-package"
         ],
         "sortKeys": {
-          "github_stars": 8835
+          "github_stars": 8846
         },
         "category": "essentials",
         "labels": []
@@ -3927,7 +3927,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5641
+          "github_stars": 5648
         },
         "category": "essentials",
         "labels": []
@@ -5983,7 +5983,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5123
+          "github_stars": 5124
         },
         "category": "capabilities",
         "labels": [
@@ -6556,7 +6556,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1310
+          "github_stars": 1311
         },
         "category": "capabilities",
         "labels": [
@@ -7814,7 +7814,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 64418,
+          "github_stars": 64458,
           "npm_weekly_downloads": 23631
         },
         "category": "capabilities",
@@ -8074,7 +8074,7 @@
           "security"
         ],
         "sortKeys": {
-          "github_stars": 2136
+          "github_stars": 2147
         },
         "category": "capabilities",
         "labels": []
@@ -9394,7 +9394,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10700,
+          "github_stars": 10701,
           "npm_weekly_downloads": 9333
         },
         "category": "interface",
@@ -9418,7 +9418,7 @@
           "architecture-diagram"
         ],
         "sortKeys": {
-          "github_stars": 102044
+          "github_stars": 102121
         },
         "category": "graphics",
         "labels": []
@@ -9426,11 +9426,11 @@
       "versions": [
         {
           "version": "1.2.0",
-          "publishTimestamp": 1796134258,
+          "publishTimestamp": 1796136677,
           "source": {
             "type": "git",
             "url": "https://github.com/tt-a1i/archify",
-            "commit": "0bca221f87be336615c56f1e93dcb16a038e5ec7",
+            "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
             "path": "integrations/deepseek-harness"
           }
         }
@@ -10148,7 +10148,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 950
+          "github_stars": 956
         },
         "category": "interface",
         "labels": []
@@ -14670,7 +14670,7 @@
           "unrestricted"
         ],
         "sortKeys": {
-          "github_stars": 14272
+          "github_stars": 14326
         },
         "category": "development",
         "labels": []
@@ -15887,7 +15887,7 @@
           "scraping"
         ],
         "sortKeys": {
-          "github_stars": 10021
+          "github_stars": 10036
         },
         "category": "capabilities",
         "labels": []
@@ -15948,7 +15948,7 @@
           "agent-skill"
         ],
         "sortKeys": {
-          "github_stars": 39479
+          "github_stars": 39491
         },
         "category": "other",
         "labels": []
@@ -16008,7 +16008,7 @@
           "background"
         ],
         "sortKeys": {
-          "github_stars": 8542
+          "github_stars": 8555
         },
         "category": "fun",
         "labels": [
@@ -16221,7 +16221,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6102
+          "github_stars": 6104
         },
         "category": "capabilities",
         "labels": []
@@ -16490,7 +16490,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3161
+          "github_stars": 3163
         },
         "category": "development",
         "labels": []
@@ -17014,7 +17014,7 @@
           "supermemory"
         ],
         "sortKeys": {
-          "github_stars": 1180,
+          "github_stars": 1184,
           "npm_weekly_downloads": 31912
         },
         "category": "capabilities",
@@ -17023,6 +17023,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.5.59",
+          "publishTimestamp": 1796150233,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.5.58",
           "publishTimestamp": 1796063367,
@@ -18761,7 +18771,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1029,
+          "github_stars": 1031,
           "npm_weekly_downloads": 2714
         },
         "category": "capabilities",
@@ -18809,7 +18819,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 638
+          "github_stars": 639
         },
         "category": "development",
         "labels": []
@@ -20429,7 +20439,7 @@
           "im"
         ],
         "sortKeys": {
-          "github_stars": 639
+          "github_stars": 640
         },
         "category": "capabilities",
         "labels": []
@@ -20658,7 +20668,7 @@
           "canvas"
         ],
         "sortKeys": {
-          "github_stars": 944,
+          "github_stars": 946,
           "npm_weekly_downloads": 4458
         },
         "category": "graphics",
@@ -21207,13 +21217,18 @@
       "name": "dsh-diagram-studio",
       "title": {
         "en": "Diagram Studio",
-        "zh": "画图工作台"
+        "zh": "Diagram Studio 画图工作台"
       },
       "description": {
-        "en": "Preview and adjust diagram-draw output in the right sidebar: edit labels, move nodes, change edges, then re-render.",
-        "zh": "在右侧栏预览并调整 diagram-draw 生成的图：改文字、挪位置、换连线，然后重渲染。"
+        "en": "Spec-driven diagram workbench for DSH: edit diagram-draw blueprints, run a deterministic doctor, review a selectable repair plan, and render SVG/PNG/HTML locally. Open it from the left sidebar; the diagram-draw skill is required (installer included). Repair requests and reference images are sent to the active DSH model via session prompts; rendering itself stays local.",
+        "zh": "面向 DSH 的规格驱动画图工作台：编辑 diagram-draw 蓝图，运行确定性体检，审阅可勾选的修改计划，并在本地渲染 SVG/PNG/HTML。安装后从左侧栏“画图”打开；需要 diagram-draw 技能（安装包内含安装脚本）。修改请求和参考图会通过会话提示发送给当前 DSH 模型，图表渲染本身仍在本地完成。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB4PSI0IiB5PSI4IiB3aWR0aD0iNTYiIGhlaWdodD0iNDgiIHJ4PSI4IiBmaWxsPSIjZWVmNGZiIiBzdHJva2U9IiMxZjRlNzkiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjEzIiB5PSIxOCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjEyIiByeD0iMiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMWY0ZTc5IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIzNCIgeT0iMTgiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzFmNGU3OSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjMiIHk9IjM4IiB3aWR0aD0iMTkiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxZjRlNzkiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik0zMSAyNGgzTTIyIDMwdjVoMTBNNDIgMzB2NUgzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGIxYTFhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjIyIiBjeT0iMzUiIHI9IjIiIGZpbGw9IiM4YjFhMWEiLz4KPC9zdmc+Cg==",
+      "author": "chillydusk",
+      "homepage": "https://github.com/chillydusk/dsh-diagram-studio#readme",
+      "repository": {
+        "url": "https://github.com/chillydusk/dsh-diagram-studio"
+      },
       "metadata": {
         "keywords": [
           "dsh",
@@ -21222,11 +21237,14 @@
           "diagram-draw",
           "blueprint",
           "svg",
+          "png",
           "flowchart",
           "architecture",
-          "cordis"
+          "cordis",
+          "plugin"
         ],
         "sortKeys": {
+          "github_stars": 0,
           "npm_weekly_downloads": 44
         },
         "category": "graphics",
@@ -21234,8 +21252,8 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1794109328,
+          "version": "1.1.1",
+          "publishTimestamp": 1796136954,
           "source": {
             "type": "npm"
           }
@@ -21762,7 +21780,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 1921,
+          "github_stars": 1926,
           "npm_weekly_downloads": 21057
         },
         "category": "graphics",
@@ -23957,6 +23975,16 @@
       },
       "versions": [
         {
+          "version": "0.7.1",
+          "publishTimestamp": 1796155829,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <1.0.0-0"
+          }
+        },
+        {
           "version": "0.7.0",
           "publishTimestamp": 1796010084,
           "source": {
@@ -24437,7 +24465,7 @@
           "ingress"
         ],
         "sortKeys": {
-          "github_stars": 1,
+          "github_stars": 2,
           "npm_weekly_downloads": 3541
         },
         "category": "token",
@@ -25332,7 +25360,7 @@
           "claude-code"
         ],
         "sortKeys": {
-          "github_stars": 140,
+          "github_stars": 141,
           "npm_weekly_downloads": 8338
         },
         "category": "token",
@@ -26223,7 +26251,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 1083
+          "github_stars": 1087
         },
         "category": "modeling",
         "labels": []
@@ -26541,7 +26569,7 @@
           "react"
         ],
         "sortKeys": {
-          "github_stars": 6915
+          "github_stars": 6924
         },
         "category": "fun",
         "labels": []
@@ -27061,7 +27089,7 @@
           "widget"
         ],
         "sortKeys": {
-          "github_stars": 7518
+          "github_stars": 7520
         },
         "category": "fun",
         "labels": []
@@ -27360,7 +27388,7 @@
           "status-card"
         ],
         "sortKeys": {
-          "github_stars": 82
+          "github_stars": 83
         },
         "category": "fun",
         "labels": []
@@ -27897,7 +27925,7 @@
           "editorial"
         ],
         "sortKeys": {
-          "github_stars": 753
+          "github_stars": 754
         },
         "category": "fun",
         "labels": []
