@@ -107,3 +107,4 @@ https://github.com/Nwflower/dsh-claude-style
 https://github.com/sinyookkkk/godogen-dsh
 https://github.com/sinyookkkk/aseprite-dsh
 https://github.com/sinyookkkk/dsh-sprites
+https://github.com/sinyookkkk/dsh-game-studios

@@ -48,7 +48,7 @@ https://sinyookkkk.github.io/dsh-plugin-market/index.json
 
 ## 商店收录了哪些 plugin
 
-目前共 **76 个**。名称就是 DSH 里可以搜索的关键字。
+目前共 **77 个**。名称就是 DSH 里可以搜索的关键字。
 
 ### 必装与实用
 
@@ -177,6 +177,7 @@ https://sinyookkkk.github.io/dsh-plugin-market/index.json
 | `godogen-dsh` | Godot / Bevy / Babylon.js / three.js 引擎选型与无头截图，图像、3D、音频素材生成 |
 | `aseprite-dsh` | Aseprite 像素画与动画工作流，14 个引导式技能直连正在运行的 Aseprite |
 | `dsh-sprites` | 从绿幕视频切出透明精灵图并统一比例生成图集，含原生工具 |
+| `dsh-game-studios` | 项目内游戏工作室工作流：初始化骨架、17 个技能、三档角色预设与委派、5 个校验 hook |
 
 ### 趣味与美化
 
