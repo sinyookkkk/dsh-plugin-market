@@ -85,6 +85,8 @@
     "dsh-draw": { "category": "graphics" },
     "dsh-draw-mode": { "category": "graphics", "labels": ["local"] },
     "dsh-image-gen": { "category": "graphics" },
+    "emil-skills-dsh": { "category": "graphics" },
+    "impeccable-dsh": { "category": "graphics" },
     "aseprite-dsh": { "category": "graphics", "labels": ["local"] },
     "dsh-sprites": { "category": "graphics", "labels": ["local"] },
     "dsh-blender-studio": { "category": "modeling", "labels": ["local"] },

@@ -64,6 +64,10 @@ dsh-draw
 dsh-draw-mode
 dsh-image-gen
 
+# 设计工程技能
+https://github.com/sinyookkkk/emil-skills-dsh
+https://github.com/sinyookkkk/impeccable-dsh
+
 # Token 优化：直接减少消耗
 dsh-boost
 dsh-context-compression-improved

@@ -48,7 +48,7 @@ https://sinyookkkk.github.io/dsh-plugin-market/index.json
 
 ## 商店收录了哪些 plugin
 
-目前共 **77 个**。名称就是 DSH 里可以搜索的关键字。
+目前共 **79 个**。名称就是 DSH 里可以搜索的关键字。
 
 ### 必装与实用
 
@@ -159,6 +159,13 @@ https://sinyookkkk.github.io/dsh-plugin-market/index.json
 | `dsh-draw` | 统一管理多种静态图片生成模型的绘图工具 |
 | `dsh-draw-mode` | 把本地 ComfyUI 接到 DSH 里绘图 |
 | `dsh-image-gen` | ChatGPT 风格文生图，支持 Gemini/OpenAI/Seedream 等 |
+
+### 设计工程
+
+| 插件 | 作用 |
+|---|---|
+| `emil-skills-dsh` | Emil Kowalski 的 20 个界面与动效技能：动效决策顺序、曲线与时长、手势、Apple 设计语言、性能、评审与审计，覆盖 Web 与 React Native |
+| `impeccable-dsh` | 给编码 agent 的一套设计词汇，24 条 `/impeccable` 设计命令（shape/critique/polish/harden 等）配 46 份参考手册，可把结果沉淀成 DESIGN.md |
 
 ### 3D 与建模
 
