@@ -141,7 +141,7 @@
           "pi-package"
         ],
         "sortKeys": {
-          "github_stars": 9522
+          "github_stars": 9553
         },
         "category": "essentials",
         "labels": []
@@ -1081,7 +1081,7 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 855
+          "github_stars": 861
         },
         "category": "essentials",
         "labels": []
@@ -4164,7 +4164,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5675
+          "github_stars": 5653
         },
         "category": "essentials",
         "labels": []
@@ -6376,7 +6376,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5196
+          "github_stars": 5200
         },
         "category": "capabilities",
         "labels": [
@@ -6967,7 +6967,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1324
+          "github_stars": 1327
         },
         "category": "capabilities",
         "labels": [
@@ -7816,7 +7816,7 @@
           "search"
         ],
         "sortKeys": {
-          "github_stars": 95
+          "github_stars": 96
         },
         "category": "capabilities",
         "labels": [
@@ -8304,8 +8304,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 74668,
-          "npm_weekly_downloads": 24420
+          "github_stars": 74909,
+          "npm_weekly_downloads": 25751
         },
         "category": "capabilities",
         "labels": [
@@ -8530,7 +8530,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 578
+          "github_stars": 580
         },
         "category": "capabilities",
         "labels": []
@@ -8564,12 +8564,21 @@
           "security"
         ],
         "sortKeys": {
-          "github_stars": 2255
+          "github_stars": 2260
         },
         "category": "capabilities",
         "labels": []
       },
       "versions": [
+        {
+          "version": "2.10.1",
+          "publishTimestamp": 1797598216,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kenryu42/cc-safety-net",
+            "commit": "7c50394413457654af27672f407a55dbd9fe088e"
+          }
+        },
         {
           "version": "2.10.0",
           "publishTimestamp": 1797476077,
@@ -9625,7 +9634,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5520
+          "github_stars": 5524
         },
         "category": "interface",
         "labels": []
@@ -9646,6 +9655,16 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "versions": [
+        {
+          "version": "0.4.32",
+          "publishTimestamp": 1797649514,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
         {
           "version": "0.4.31",
           "publishTimestamp": 1797567774,
@@ -10109,8 +10128,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10846,
-          "npm_weekly_downloads": 16199
+          "github_stars": 10859,
+          "npm_weekly_downloads": 18168
         },
         "category": "interface",
         "labels": []
@@ -10133,7 +10152,7 @@
           "architecture-diagram"
         ],
         "sortKeys": {
-          "github_stars": 112008
+          "github_stars": 112228
         },
         "category": "graphics",
         "labels": []
@@ -10141,11 +10160,11 @@
       "versions": [
         {
           "version": "1.2.0",
-          "publishTimestamp": 1797573763,
+          "publishTimestamp": 1797653020,
           "source": {
             "type": "git",
             "url": "https://github.com/tt-a1i/archify",
-            "commit": "37d174b93361eb1a90db1e454a6eab946ddf1bb7",
+            "commit": "7c60afd49a38c8b3475acd426df907494669e956",
             "path": "integrations/deepseek-harness"
           }
         }
@@ -10959,7 +10978,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1319
+          "github_stars": 1326
         },
         "category": "interface",
         "labels": []
@@ -10986,7 +11005,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 232
+          "npm_weekly_downloads": 226
         },
         "category": "development",
         "labels": []
@@ -11053,7 +11072,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1,
-          "npm_weekly_downloads": 91
+          "npm_weekly_downloads": 93
         },
         "category": "development",
         "labels": []
@@ -11431,7 +11450,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1,
-          "npm_weekly_downloads": 550
+          "npm_weekly_downloads": 662
         },
         "category": "development",
         "labels": []
@@ -11476,12 +11495,24 @@
           "json-rpc"
         ],
         "sortKeys": {
-          "github_stars": 44
+          "github_stars": 45
         },
         "category": "development",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.5.34",
+          "publishTimestamp": 1797610204,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/PerryLink/dsh-lsp-actions",
+            "commit": "933bd3d24817b71d86587c88ff47ff49d0095561"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.33",
           "publishTimestamp": 1797293682,
@@ -15923,12 +15954,39 @@
           "unrestricted"
         ],
         "sortKeys": {
-          "github_stars": 19928
+          "github_stars": 20193
         },
         "category": "development",
         "labels": []
       },
       "versions": [
+        {
+          "version": "1.8.16",
+          "publishTimestamp": 1797640192,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "bdc07b0f8b21b3bf06a3e0e1d3c8620264712ba7"
+          }
+        },
+        {
+          "version": "1.8.15",
+          "publishTimestamp": 1797609073,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "57d93e6df4f5157cfe8a393de03babefee82eb86"
+          }
+        },
+        {
+          "version": "1.8.14",
+          "publishTimestamp": 1797594792,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "01085e6ec67ceb82ade143f237b8c7efc4bc4a0d"
+          }
+        },
         {
           "version": "1.8.13",
           "publishTimestamp": 1797522413,
@@ -17356,7 +17414,7 @@
           "scraping"
         ],
         "sortKeys": {
-          "github_stars": 11052
+          "github_stars": 11100
         },
         "category": "capabilities",
         "labels": []
@@ -17417,7 +17475,7 @@
           "agent-skill"
         ],
         "sortKeys": {
-          "github_stars": 40724
+          "github_stars": 40763
         },
         "category": "other",
         "labels": []
@@ -17477,7 +17535,7 @@
           "background"
         ],
         "sortKeys": {
-          "github_stars": 10104
+          "github_stars": 10181
         },
         "category": "fun",
         "labels": [
@@ -17750,12 +17808,24 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6420
+          "github_stars": 6452
         },
         "category": "capabilities",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.5.10",
+          "publishTimestamp": 1797593694,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "1b6c50d1fd06891150279f28fad0c62922aaa9d5"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0"
+          }
+        },
         {
           "version": "0.5.9",
           "publishTimestamp": 1797526648,
@@ -18050,7 +18120,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3376
+          "github_stars": 3387
         },
         "category": "development",
         "labels": []
@@ -18599,8 +18669,8 @@
           "supermemory"
         ],
         "sortKeys": {
-          "github_stars": 1281,
-          "npm_weekly_downloads": 51544
+          "github_stars": 1287,
+          "npm_weekly_downloads": 55561
         },
         "category": "capabilities",
         "labels": [
@@ -18608,6 +18678,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.5.72",
+          "publishTimestamp": 1797618873,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.71",
           "publishTimestamp": 1797532434,
@@ -19744,7 +19824,7 @@
           "deepseek-harness"
         ],
         "sortKeys": {
-          "github_stars": 1115
+          "github_stars": 1117
         },
         "category": "capabilities",
         "labels": [
@@ -20033,6 +20113,16 @@
         "url": "https://github.com/Alice-Marx/dsh-model-router"
       },
       "versions": [
+        {
+          "version": "0.87.2",
+          "publishTimestamp": 1797593119,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.3 || 0.3.0-rc.4"
+          }
+        },
         {
           "version": "0.87.1",
           "publishTimestamp": 1797505856,
@@ -20557,7 +20647,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1038,
-          "npm_weekly_downloads": 1484
+          "npm_weekly_downloads": 1543
         },
         "category": "capabilities",
         "labels": []
@@ -20604,12 +20694,24 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 685
+          "github_stars": 688
         },
         "category": "development",
         "labels": []
       },
       "versions": [
+        {
+          "version": "1.5.19",
+          "publishTimestamp": 1797641632,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MichengAI/dsh-skills-manager",
+            "commit": "9441b8db0ae0771e675b859f9ac1892af889b85e"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
         {
           "version": "1.5.18",
           "publishTimestamp": 1797520407,
@@ -22356,7 +22458,7 @@
           "im"
         ],
         "sortKeys": {
-          "github_stars": 685
+          "github_stars": 686
         },
         "category": "capabilities",
         "labels": []
@@ -22498,7 +22600,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 45
+          "npm_weekly_downloads": 47
         },
         "category": "graphics",
         "labels": []
@@ -22539,7 +22641,7 @@
         ],
         "sortKeys": {
           "github_stars": 4,
-          "npm_weekly_downloads": 392
+          "npm_weekly_downloads": 401
         },
         "category": "graphics",
         "labels": []
@@ -22607,8 +22709,8 @@
           "ai-video"
         ],
         "sortKeys": {
-          "github_stars": 1137,
-          "npm_weekly_downloads": 8853
+          "github_stars": 1148,
+          "npm_weekly_downloads": 9300
         },
         "category": "graphics",
         "labels": []
@@ -22950,7 +23052,7 @@
         ],
         "sortKeys": {
           "github_stars": 23,
-          "npm_weekly_downloads": 525
+          "npm_weekly_downloads": 558
         },
         "category": "graphics",
         "labels": []
@@ -23106,7 +23208,7 @@
         ],
         "sortKeys": {
           "github_stars": 26,
-          "npm_weekly_downloads": 5042
+          "npm_weekly_downloads": 4526
         },
         "category": "graphics",
         "labels": []
@@ -23258,7 +23360,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 1182
+          "npm_weekly_downloads": 1227
         },
         "category": "graphics",
         "labels": []
@@ -23403,7 +23505,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 2,
-          "npm_weekly_downloads": 460
+          "npm_weekly_downloads": 504
         },
         "category": "graphics",
         "labels": []
@@ -23440,12 +23542,22 @@
         ],
         "sortKeys": {
           "github_stars": 15,
-          "npm_weekly_downloads": 2573
+          "npm_weekly_downloads": 2707
         },
         "category": "graphics",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.2.37",
+          "publishTimestamp": 1797641540,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+          }
+        },
         {
           "version": "0.2.36",
           "publishTimestamp": 1797332952,
@@ -23829,7 +23941,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 309
+          "npm_weekly_downloads": 308
         },
         "category": "graphics",
         "labels": [
@@ -23907,8 +24019,8 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 2170,
-          "npm_weekly_downloads": 28522
+          "github_stars": 2166,
+          "npm_weekly_downloads": 32071
         },
         "category": "graphics",
         "labels": []
@@ -24446,7 +24558,7 @@
         ],
         "sortKeys": {
           "github_stars": 3,
-          "npm_weekly_downloads": 1616
+          "npm_weekly_downloads": 1685
         },
         "category": "token",
         "labels": [
@@ -24918,7 +25030,7 @@
         ],
         "sortKeys": {
           "github_stars": 18,
-          "npm_weekly_downloads": 102052
+          "npm_weekly_downloads": 104569
         },
         "category": "token",
         "labels": [
@@ -26583,7 +26695,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 490
+          "npm_weekly_downloads": 726
         },
         "category": "token",
         "labels": [
@@ -26608,8 +26720,8 @@
           "compaction"
         ],
         "sortKeys": {
-          "github_stars": 436,
-          "npm_weekly_downloads": 3445
+          "github_stars": 439,
+          "npm_weekly_downloads": 3761
         },
         "category": "token",
         "labels": [
@@ -26916,8 +27028,8 @@
           "conversation-history"
         ],
         "sortKeys": {
-          "github_stars": 150,
-          "npm_weekly_downloads": 7299
+          "github_stars": 153,
+          "npm_weekly_downloads": 7244
         },
         "category": "token",
         "labels": [
@@ -26925,6 +27037,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.8.25",
+          "publishTimestamp": 1797654789,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <1.0.0-0"
+          }
+        },
         {
           "version": "0.8.24",
           "publishTimestamp": 1797582753,
@@ -27355,7 +27477,7 @@
           "compaction"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 1080
+          "npm_weekly_downloads": 1121
         },
         "category": "token",
         "labels": [
@@ -27677,7 +27799,7 @@
         ],
         "sortKeys": {
           "github_stars": 3,
-          "npm_weekly_downloads": 3174
+          "npm_weekly_downloads": 3124
         },
         "category": "token",
         "labels": [
@@ -27807,7 +27929,7 @@
         ],
         "sortKeys": {
           "github_stars": 7,
-          "npm_weekly_downloads": 354
+          "npm_weekly_downloads": 362
         },
         "category": "token",
         "labels": [
@@ -27883,7 +28005,7 @@
         ],
         "sortKeys": {
           "github_stars": 2,
-          "npm_weekly_downloads": 357
+          "npm_weekly_downloads": 378
         },
         "category": "token",
         "labels": [
@@ -28021,7 +28143,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 308
+          "npm_weekly_downloads": 336
         },
         "category": "token",
         "labels": [
@@ -28271,7 +28393,7 @@
         ],
         "sortKeys": {
           "github_stars": 25,
-          "npm_weekly_downloads": 144
+          "npm_weekly_downloads": 174
         },
         "category": "token",
         "labels": [
@@ -28399,27 +28521,27 @@
     {
       "name": "dsh-token-manager",
       "title": "dsh-token-manager",
-      "description": "DSH Token Manager — Token 成本监控、模型调用效率分析与上下文优化（DeepSeek Harness Cordis 插件）",
+      "description": "智控引擎 ControlX (ControlX) — AI Resource Optimization Engine：面向 AI Agent 的智能资源调度与效率优化引擎：按需推理、上下文精简、缓存复用与智能调度。（DeepSeek Harness Cordis 插件，内部包名保持不变）",
       "icon": "data:image/png;base64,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",
       "author": "ZHIRAI",
-      "homepage": "https://github.com/zhirai-tech/dsh-token-manager#readme",
+      "homepage": "https://zhirai.cloud",
       "repository": {
         "url": "https://github.com/zhirai-tech/dsh-token-manager"
       },
       "metadata": {
         "keywords": [
+          "controlx",
+          "zhikong",
+          "ai-resource-optimization",
+          "adaptive-reasoning",
+          "context-optimization",
           "deepseek-harness",
-          "dsh",
           "dsh-plugin",
-          "tokens",
-          "cost",
-          "monitoring",
-          "cache",
-          "observability"
+          "token-cost"
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 288
+          "npm_weekly_downloads": 305
         },
         "category": "token",
         "labels": [
@@ -28427,6 +28549,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1797632425,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.5 <0.4.0"
+          }
+        },
         {
           "version": "1.3.3",
           "publishTimestamp": 1793564296,
@@ -28463,7 +28595,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 245
+          "npm_weekly_downloads": 243
         },
         "category": "token",
         "labels": [
@@ -28525,7 +28657,7 @@
         ],
         "sortKeys": {
           "github_stars": 12,
-          "npm_weekly_downloads": 255
+          "npm_weekly_downloads": 292
         },
         "category": "token",
         "labels": [
@@ -28631,8 +28763,8 @@
           "claude-code"
         ],
         "sortKeys": {
-          "github_stars": 142,
-          "npm_weekly_downloads": 7764
+          "github_stars": 136,
+          "npm_weekly_downloads": 5107
         },
         "category": "token",
         "labels": [
@@ -29592,7 +29724,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 1167
+          "github_stars": 1170
         },
         "category": "modeling",
         "labels": []
@@ -29946,7 +30078,7 @@
           "react"
         ],
         "sortKeys": {
-          "github_stars": 7304
+          "github_stars": 7317
         },
         "category": "fun",
         "labels": []
@@ -30531,7 +30663,7 @@
           "widget"
         ],
         "sortKeys": {
-          "github_stars": 7674
+          "github_stars": 7683
         },
         "category": "fun",
         "labels": []
@@ -31448,7 +31580,7 @@
           "editorial"
         ],
         "sortKeys": {
-          "github_stars": 882
+          "github_stars": 887
         },
         "category": "fun",
         "labels": []
