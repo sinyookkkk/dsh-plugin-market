@@ -141,7 +141,7 @@
           "pi-package"
         ],
         "sortKeys": {
-          "github_stars": 9553
+          "github_stars": 9572
         },
         "category": "essentials",
         "labels": []
@@ -1081,7 +1081,7 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 861
+          "github_stars": 863
         },
         "category": "essentials",
         "labels": []
@@ -4164,7 +4164,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5653
+          "github_stars": 5675
         },
         "category": "essentials",
         "labels": []
@@ -6376,7 +6376,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5200
+          "github_stars": 5208
         },
         "category": "capabilities",
         "labels": [
@@ -6967,7 +6967,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1327
+          "github_stars": 1331
         },
         "category": "capabilities",
         "labels": [
@@ -8304,8 +8304,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 74909,
-          "npm_weekly_downloads": 25751
+          "github_stars": 75177,
+          "npm_weekly_downloads": 28472
         },
         "category": "capabilities",
         "labels": [
@@ -8530,7 +8530,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 580
+          "github_stars": 581
         },
         "category": "capabilities",
         "labels": []
@@ -8564,7 +8564,7 @@
           "security"
         ],
         "sortKeys": {
-          "github_stars": 2260
+          "github_stars": 2261
         },
         "category": "capabilities",
         "labels": []
@@ -9634,7 +9634,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5524
+          "github_stars": 5533
         },
         "category": "interface",
         "labels": []
@@ -10128,8 +10128,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10859,
-          "npm_weekly_downloads": 18168
+          "github_stars": 10865,
+          "npm_weekly_downloads": 21374
         },
         "category": "interface",
         "labels": []
@@ -10152,7 +10152,7 @@
           "architecture-diagram"
         ],
         "sortKeys": {
-          "github_stars": 112228
+          "github_stars": 112513
         },
         "category": "graphics",
         "labels": []
@@ -10160,11 +10160,11 @@
       "versions": [
         {
           "version": "1.2.0",
-          "publishTimestamp": 1797653020,
+          "publishTimestamp": 1797698516,
           "source": {
             "type": "git",
             "url": "https://github.com/tt-a1i/archify",
-            "commit": "7c60afd49a38c8b3475acd426df907494669e956",
+            "commit": "7b8bf79125ce839b775cb5d538976f041ebaa3e2",
             "path": "integrations/deepseek-harness"
           }
         }
@@ -10978,7 +10978,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1326
+          "github_stars": 1339
         },
         "category": "interface",
         "labels": []
@@ -11005,7 +11005,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 226
+          "npm_weekly_downloads": 211
         },
         "category": "development",
         "labels": []
@@ -11072,7 +11072,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1,
-          "npm_weekly_downloads": 93
+          "npm_weekly_downloads": 80
         },
         "category": "development",
         "labels": []
@@ -11450,7 +11450,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1,
-          "npm_weekly_downloads": 662
+          "npm_weekly_downloads": 768
         },
         "category": "development",
         "labels": []
@@ -11501,6 +11501,30 @@
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.5.36",
+          "publishTimestamp": 1797745264,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/PerryLink/dsh-lsp-actions",
+            "commit": "ccb7a896d7d89b7f80f38f1a713c6ea15e2350b1"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.5.35",
+          "publishTimestamp": 1797737492,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/PerryLink/dsh-lsp-actions",
+            "commit": "0fd38b958208f4b5952533968e8a57226fa75b83"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.34",
           "publishTimestamp": 1797610204,
@@ -15954,7 +15978,7 @@
           "unrestricted"
         ],
         "sortKeys": {
-          "github_stars": 20193
+          "github_stars": 20435
         },
         "category": "development",
         "labels": []
@@ -17414,7 +17438,7 @@
           "scraping"
         ],
         "sortKeys": {
-          "github_stars": 11100
+          "github_stars": 11144
         },
         "category": "capabilities",
         "labels": []
@@ -17475,7 +17499,7 @@
           "agent-skill"
         ],
         "sortKeys": {
-          "github_stars": 40763
+          "github_stars": 40833
         },
         "category": "other",
         "labels": []
@@ -17535,7 +17559,7 @@
           "background"
         ],
         "sortKeys": {
-          "github_stars": 10181
+          "github_stars": 10275
         },
         "category": "fun",
         "labels": [
@@ -17808,12 +17832,24 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6452
+          "github_stars": 6463
         },
         "category": "capabilities",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.5.11",
+          "publishTimestamp": 1797706798,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "6ec7410b6fe9b45769f19b95e5515004a7bd3694"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0"
+          }
+        },
         {
           "version": "0.5.10",
           "publishTimestamp": 1797593694,
@@ -18120,7 +18156,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3387
+          "github_stars": 3397
         },
         "category": "development",
         "labels": []
@@ -18669,8 +18705,8 @@
           "supermemory"
         ],
         "sortKeys": {
-          "github_stars": 1287,
-          "npm_weekly_downloads": 55561
+          "github_stars": 1291,
+          "npm_weekly_downloads": 60240
         },
         "category": "capabilities",
         "labels": [
@@ -19824,7 +19860,7 @@
           "deepseek-harness"
         ],
         "sortKeys": {
-          "github_stars": 1117
+          "github_stars": 1116
         },
         "category": "capabilities",
         "labels": [
@@ -20647,7 +20683,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1038,
-          "npm_weekly_downloads": 1543
+          "npm_weekly_downloads": 1695
         },
         "category": "capabilities",
         "labels": []
@@ -20694,7 +20730,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 688
+          "github_stars": 690
         },
         "category": "development",
         "labels": []
@@ -22458,7 +22494,7 @@
           "im"
         ],
         "sortKeys": {
-          "github_stars": 686
+          "github_stars": 688
         },
         "category": "capabilities",
         "labels": []
@@ -22600,7 +22636,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 47
+          "npm_weekly_downloads": 45
         },
         "category": "graphics",
         "labels": []
@@ -22641,7 +22677,7 @@
         ],
         "sortKeys": {
           "github_stars": 4,
-          "npm_weekly_downloads": 401
+          "npm_weekly_downloads": 399
         },
         "category": "graphics",
         "labels": []
@@ -22709,8 +22745,8 @@
           "ai-video"
         ],
         "sortKeys": {
-          "github_stars": 1148,
-          "npm_weekly_downloads": 9300
+          "github_stars": 1168,
+          "npm_weekly_downloads": 9701
         },
         "category": "graphics",
         "labels": []
@@ -23052,7 +23088,7 @@
         ],
         "sortKeys": {
           "github_stars": 23,
-          "npm_weekly_downloads": 558
+          "npm_weekly_downloads": 587
         },
         "category": "graphics",
         "labels": []
@@ -23208,12 +23244,19 @@
         ],
         "sortKeys": {
           "github_stars": 26,
-          "npm_weekly_downloads": 4526
+          "npm_weekly_downloads": 4593
         },
         "category": "graphics",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1797683890,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "0.6.0-alpha.1",
           "publishTimestamp": 1796703160,
@@ -23360,7 +23403,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 1227
+          "npm_weekly_downloads": 1281
         },
         "category": "graphics",
         "labels": []
@@ -23505,7 +23548,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 2,
-          "npm_weekly_downloads": 504
+          "npm_weekly_downloads": 521
         },
         "category": "graphics",
         "labels": []
@@ -23542,7 +23585,7 @@
         ],
         "sortKeys": {
           "github_stars": 15,
-          "npm_weekly_downloads": 2707
+          "npm_weekly_downloads": 2676
         },
         "category": "graphics",
         "labels": []
@@ -23941,7 +23984,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 308
+          "npm_weekly_downloads": 286
         },
         "category": "graphics",
         "labels": [
@@ -24019,8 +24062,8 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 2166,
-          "npm_weekly_downloads": 32071
+          "github_stars": 2176,
+          "npm_weekly_downloads": 40261
         },
         "category": "graphics",
         "labels": []
@@ -24558,7 +24601,7 @@
         ],
         "sortKeys": {
           "github_stars": 3,
-          "npm_weekly_downloads": 1685
+          "npm_weekly_downloads": 1136
         },
         "category": "token",
         "labels": [
@@ -24990,54 +25033,31 @@
     },
     {
       "name": "dsh-context-compression-improved",
-      "title": {
-        "en": "Context compression selector",
-        "de": "Selektor zur Kontextkompression",
-        "es": "Selector de compresión de contexto",
-        "fr": "Sélecteur de compression de contexte",
-        "it": "Selettore di compressione del contesto",
-        "ja": "コンテキスト圧縮セレクター",
-        "ko": "컨텍스트 압축 셀렉터",
-        "pt": "Seletor de compressão de contexto",
-        "ru": "Селектор сжатия контекста",
-        "zh": "上下文压缩选择器"
-      },
-      "description": {
-        "en": "An improved fork of dsh-context-compression-selector — an auditable tool-result context-compression selector for DeepSeek Harness — adding an orthogonal code-skeleton compression gate.",
-        "de": "Ein verbesserter Fork von dsh-context-compression-selector — ein prüfbarer Selektor zur Kontextkompression von Tool-Ergebnissen für den DeepSeek Harness — ergänzt um ein orthogonales Gate zur Komprimierung von Code-Skeletten.",
-        "es": "Un fork mejorado de dsh-context-compression-selector — un selector auditable de compresión de contexto de resultados de herramientas para DeepSeek Harness — que añade una puerta de compresión de esqueletos de código ortogonal.",
-        "fr": "Un fork amélioré de dsh-context-compression-selector — un sélecteur auditable de compression du contexte des résultats d'outils pour DeepSeek Harness — qui ajoute une porte de compression des squelettes de code orthogonale.",
-        "it": "Un fork migliorato di dsh-context-compression-selector — un selettore verificabile di compressione del contesto dei risultati degli strumenti per DeepSeek Harness — con l'aggiunta di un gate di compressione degli scheletri di codice ortogonale.",
-        "ja": "dsh-context-compression-selector の改良フォーク——DeepSeek Harness 向けの監査可能なツール結果コンテキスト圧縮セレクターに、直交するコードスケルトン圧縮ゲートを追加しました。",
-        "ko": "dsh-context-compression-selector의 개선 포크——DeepSeek Harness용 감사 가능한 도구 결과 컨텍스트 압축 셀렉터에, 직교하는 코드 스켈레톤 압축 게이트*를추가했습니다.",
-        "pt": "Fork aprimorado do dsh-context-compression-selector — um seletor auditable de compressão de contexto dos resultados de ferramentas para o DeepSeek Harness — que adiciona uma porta ortogonal de compressão de esqueletos de código.",
-        "ru": "Улучшенный форк dsh-context-compression-selector — проверяемого селектора сжатия контекста результатов инструментов для DeepSeek Harness — с добавлением ортогонального гейта сжатия скелетов кода.",
-        "zh": "dsh-context-compression-selector 的改进版 fork——面向 DeepSeek Harness 的可审计工具结果上下文压缩选择器，新增正交的代码骨架压缩门*。"
-      },
-      "author": "WilliamShi666",
-      "homepage": "https://github.com/drscrewdriver/dsh-context-compression-improved#readme",
+      "title": "dsh-context-compression-improved",
       "repository": {
-        "url": "https://github.com/drscrewdriver/dsh-context-compression-improved",
-        "directory": "packages/selector"
-      },
-      "metadata": {
-        "keywords": [
-          "deepseek",
-          "harness",
-          "context",
-          "compression",
-          "plugin"
-        ],
-        "sortKeys": {
-          "github_stars": 18,
-          "npm_weekly_downloads": 104569
-        },
-        "category": "token",
-        "labels": [
-          "saving"
-        ]
+        "url": "https://github.com/drscrewdriver/dsh-context-compression-improved"
       },
       "versions": [
+        {
+          "version": "0.27.1",
+          "publishTimestamp": 1797741305,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.27.0",
+          "publishTimestamp": 1797708169,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+          }
+        },
         {
           "version": "0.26.1",
           "publishTimestamp": 1797503839,
@@ -26478,7 +26498,17 @@
             "dsh": ">=0.1.1-rc.2 <0.2.0-0"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 18,
+          "npm_weekly_downloads": 105450
+        },
+        "category": "token",
+        "labels": [
+          "saving"
+        ]
+      }
     },
     {
       "name": "dsh-context-fold",
@@ -26695,7 +26725,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 726
+          "npm_weekly_downloads": 727
         },
         "category": "token",
         "labels": [
@@ -26720,8 +26750,8 @@
           "compaction"
         ],
         "sortKeys": {
-          "github_stars": 439,
-          "npm_weekly_downloads": 3761
+          "github_stars": 442,
+          "npm_weekly_downloads": 3341
         },
         "category": "token",
         "labels": [
@@ -27028,8 +27058,8 @@
           "conversation-history"
         ],
         "sortKeys": {
-          "github_stars": 153,
-          "npm_weekly_downloads": 7244
+          "github_stars": 154,
+          "npm_weekly_downloads": 6690
         },
         "category": "token",
         "labels": [
@@ -27037,6 +27067,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.8.26",
+          "publishTimestamp": 1797682496,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <1.0.0-0"
+          }
+        },
         {
           "version": "0.8.25",
           "publishTimestamp": 1797654789,
@@ -27477,7 +27517,7 @@
           "compaction"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 1121
+          "npm_weekly_downloads": 1079
         },
         "category": "token",
         "labels": [
@@ -27799,7 +27839,7 @@
         ],
         "sortKeys": {
           "github_stars": 3,
-          "npm_weekly_downloads": 3124
+          "npm_weekly_downloads": 2920
         },
         "category": "token",
         "labels": [
@@ -27929,7 +27969,7 @@
         ],
         "sortKeys": {
           "github_stars": 7,
-          "npm_weekly_downloads": 362
+          "npm_weekly_downloads": 342
         },
         "category": "token",
         "labels": [
@@ -28005,7 +28045,7 @@
         ],
         "sortKeys": {
           "github_stars": 2,
-          "npm_weekly_downloads": 378
+          "npm_weekly_downloads": 368
         },
         "category": "token",
         "labels": [
@@ -28122,8 +28162,8 @@
         "zh": "上下文批改"
       },
       "description": {
-        "en": "Context Redline (dsh-context-redline): the context browser made editable — read the full text, edit one item, save locally only, and carry it into a child session verbatim. Coexists with the upstream context plugin; neither overrides the other.",
-        "zh": "上下文批改（dsh-context-redline）：把上下文浏览器做成可编辑的 —— 看全文、改一条、只存本地，开子会话时逐字带进去。与上游那个上下文插件并存、互不覆盖。"
+        "en": "Context Redline (dsh-context-redline): the context browser made editable — read the full text, edit one item, save locally only, and carry it into a child session verbatim. Supports an optional DSH worktree (including the L0 migration path) and, once a run is complete, a confirmed merge back into the branch it started from. Coexists with the upstream context plugin; neither overrides the other.",
+        "zh": "上下文批改（dsh-context-redline）：把上下文浏览器做成可编辑的 —— 看全文、改一条、只存本地，开子会话时逐字带进去。支持可选 DSH 工作树（含 L0 迁移），完工后可确认合并回启动时的原分支。与上游那个上下文插件并存、互不覆盖。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjwhLS0gT3JpZ2luYWwgYXJ0d29yayBmb3IgZHNoLWNvbnRleHQtcmVkbGluZSAoTUlUKS4gTm90IGRlcml2ZWQgZnJvbSB0aGUgZHNoLWNvbnRleHQgaWNvbjogdGhpcyBpcyBhIHJlZGxpbmUtb24tY29udGV4dC1yb3dzIG1vdGlmIGRyYXduIGZvciB0aGlzIGZvcmsuIC0tPgogIDxwYXRoIGQ9Ik0xMDkgMTY4SDEwOUExMyAxMyAwIDAgMSAxMjIgMTgxVjg0M0ExMyAxMyAwIDAgMSAxMDkgODU2SDEwOUExMyAxMyAwIDAgMSA5NiA4NDNWMTgxQTEzIDEzIDAgMCAxIDEwOSAxNjhaIiBmaWxsPSIjN0M1Q0Q2Ii8+CiAgPHBhdGggZD0iTTIwNiAxNjhIODk4QTMwIDMwIDAgMCAxIDkyOCAxOThWMjMwQTMwIDMwIDAgMCAxIDg5OCAyNjBIMjA2QTMwIDMwIDAgMCAxIDE3NiAyMzBWMTk4QTMwIDMwIDAgMCAxIDIwNiAxNjhaIiBmaWxsPSIjNUI2NDc4Ii8+CiAgPHBhdGggZD0iTTIwNiAzMDBINzQ2QTMwIDMwIDAgMCAxIDc3NiAzMzBWMzYyQTMwIDMwIDAgMCAxIDc0NiAzOTJIMjA2QTMwIDMwIDAgMCAxIDE3NiAzNjJWMzMwQTMwIDMwIDAgMCAxIDIwNiAzMDBaIiBmaWxsPSIjNEY2M0M4Ii8+CiAgPHBhdGggZD0iTTIwNiA0MzJIODUwQTMwIDMwIDAgMCAxIDg4MCA0NjJWNDk0QTMwIDMwIDAgMCAxIDg1MCA1MjRIMjA2QTMwIDMwIDAgMCAxIDE3NiA0OTRWNDYyQTMwIDMwIDAgMCAxIDIwNiA0MzJaIiBmaWxsPSIjRTBBMzJFIi8+CiAgPHBhdGggZD0iTTIwNiA1NjRINjY2QTMwIDMwIDAgMCAxIDY5NiA1OTRWNjI2QTMwIDMwIDAgMCAxIDY2NiA2NTZIMjA2QTMwIDMwIDAgMCAxIDE3NiA2MjZWNTk0QTMwIDMwIDAgMCAxIDIwNiA1NjRaIiBmaWxsPSIjMkZBM0EwIi8+CiAgPHBhdGggZD0iTTIwNiA2OTZIODE4QTMwIDMwIDAgMCAxIDg0OCA3MjZWNzU4QTMwIDMwIDAgMCAxIDgxOCA3ODhIMjA2QTMwIDMwIDAgMCAxIDE3NiA3NThWNzI2QTMwIDMwIDAgMCAxIDIwNiA2OTZaIiBmaWxsPSIjRDAzNDJDIi8+CiAgPHBhdGggZD0iTTIwNiA4MjhINTA2QTMwIDMwIDAgMCAxIDUzNiA4NThWODkwQTMwIDMwIDAgMCAxIDUwNiA5MjBIMjA2QTMwIDMwIDAgMCAxIDE3NiA4OTBWODU4QTMwIDMwIDAgMCAxIDIwNiA4MjhaIiBmaWxsPSIjNUI2NDc4Ii8+CiAgPHBhdGggZD0iTTIyNSA4NzdMODcxIDM3Mkw4OTkgMzc1TDg5OSAzNzVMODk1IDQwM0wyNDkgOTA4TDIyMSA5MDVMMjIxIDkwNVoiIGZpbGw9IiNEMDM0MkMiLz4KICA8cGF0aCBkPSJNNzk0IDM3Mkg4MjRBMjQgMjQgMCAwIDEgODQ4IDM5NlY0MjZBMjQgMjQgMCAwIDEgODI0IDQ1MEg3OTRBMjQgMjQgMCAwIDEgNzcwIDQyNlYzOTZBMjQgMjQgMCAwIDEgNzk0IDM3MloiIGZpbGw9IiNEMDM0MkMiLz4KICA8cGF0aCBkPSJNMjUwIDk3NGE0NiA0NiAwIDEgMCA5MiAwIDQ2IDQ2IDAgMSAwLTkyIDBaIiBmaWxsPSIjN0M1Q0Q2Ii8+Cjwvc3ZnPgo=",
       "homepage": "https://github.com/idoall/dsh-context-redline#readme",
@@ -28143,7 +28183,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 336
+          "npm_weekly_downloads": 274
         },
         "category": "token",
         "labels": [
@@ -28151,6 +28191,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.10.1",
+          "publishTimestamp": 1797735807,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.4.0-0"
+          }
+        },
         {
           "version": "0.9.4",
           "publishTimestamp": 1795445764,
@@ -28393,7 +28443,7 @@
         ],
         "sortKeys": {
           "github_stars": 25,
-          "npm_weekly_downloads": 174
+          "npm_weekly_downloads": 144
         },
         "category": "token",
         "labels": [
@@ -28526,7 +28576,7 @@
       "author": "ZHIRAI",
       "homepage": "https://zhirai.cloud",
       "repository": {
-        "url": "https://github.com/zhirai-tech/dsh-token-manager"
+        "url": "https://github.com/ZHIRAI-Labs/dsh-token-manager"
       },
       "metadata": {
         "keywords": [
@@ -28541,7 +28591,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 305
+          "npm_weekly_downloads": 1064
         },
         "category": "token",
         "labels": [
@@ -28549,6 +28599,36 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.5.2",
+          "publishTimestamp": 1797720856,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.5 <0.4.0"
+          }
+        },
+        {
+          "version": "1.5.1",
+          "publishTimestamp": 1797715977,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.5 <0.4.0"
+          }
+        },
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1797713666,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.5 <0.4.0"
+          }
+        },
         {
           "version": "1.4.0",
           "publishTimestamp": 1797632425,
@@ -28595,7 +28675,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 243
+          "npm_weekly_downloads": 242
         },
         "category": "token",
         "labels": [
@@ -28657,7 +28737,7 @@
         ],
         "sortKeys": {
           "github_stars": 12,
-          "npm_weekly_downloads": 292
+          "npm_weekly_downloads": 283
         },
         "category": "token",
         "labels": [
@@ -28763,8 +28843,8 @@
           "claude-code"
         ],
         "sortKeys": {
-          "github_stars": 136,
-          "npm_weekly_downloads": 5107
+          "github_stars": 137,
+          "npm_weekly_downloads": 3010
         },
         "category": "token",
         "labels": [
@@ -29278,7 +29358,7 @@
           "svg"
         ],
         "sortKeys": {
-          "github_stars": 56
+          "github_stars": 57
         },
         "category": "modeling",
         "labels": [
@@ -29724,7 +29804,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 1170
+          "github_stars": 1173
         },
         "category": "modeling",
         "labels": []
@@ -30078,7 +30158,7 @@
           "react"
         ],
         "sortKeys": {
-          "github_stars": 7317
+          "github_stars": 7336
         },
         "category": "fun",
         "labels": []
@@ -30663,7 +30743,7 @@
           "widget"
         ],
         "sortKeys": {
-          "github_stars": 7683
+          "github_stars": 7692
         },
         "category": "fun",
         "labels": []
@@ -31532,7 +31612,7 @@
           "sticker"
         ],
         "sortKeys": {
-          "github_stars": 621
+          "github_stars": 623
         },
         "category": "fun",
         "labels": []
@@ -31580,7 +31660,7 @@
           "editorial"
         ],
         "sortKeys": {
-          "github_stars": 887
+          "github_stars": 896
         },
         "category": "fun",
         "labels": []
