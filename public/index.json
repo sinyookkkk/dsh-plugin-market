@@ -141,7 +141,7 @@
           "pi-package"
         ],
         "sortKeys": {
-          "github_stars": 9791
+          "github_stars": 9813
         },
         "category": "essentials",
         "labels": []
@@ -1052,11 +1052,67 @@
     {
       "name": "dsh-cost-meter",
       "title": {
-        "en": "dsh-cost-meter",
+        "en": "Cost meter (dsh-cost-meter)",
+        "ar": "مقياس التكلفة (dsh-cost-meter)",
+        "bn": "খরচের হিসাব (dsh-cost-meter)",
+        "cs": "Měřič nákladů (dsh-cost-meter)",
+        "de": "Kostenmessung (dsh-cost-meter)",
+        "el": "Μέτρηση κόστους (dsh-cost-meter)",
+        "es": "Medidor de costes (dsh-cost-meter)",
+        "fa": "هزینه‌سنج (dsh-cost-meter)",
+        "fr": "Suivi des coûts (dsh-cost-meter)",
+        "he": "מד עלויות (dsh-cost-meter)",
+        "hi": "खर्च का हिसाब (dsh-cost-meter)",
+        "hu": "Költségmérő (dsh-cost-meter)",
+        "id": "Pengukur Biaya (dsh-cost-meter)",
+        "it": "Monitoraggio dei costi (dsh-cost-meter)",
+        "ja": "料金メーター (dsh-cost-meter)",
+        "ko": "비용 측정 (dsh-cost-meter)",
+        "ms": "Meter kos (dsh-cost-meter)",
+        "nl": "Kostenmeter (dsh-cost-meter)",
+        "pl": "Licznik kosztów (dsh-cost-meter)",
+        "pt": "Medidor de custos (dsh-cost-meter)",
+        "ro": "Monitor de costuri (dsh-cost-meter)",
+        "ru": "Учёт расходов (dsh-cost-meter)",
+        "sv": "Kostnadsmätare (dsh-cost-meter)",
+        "th": "เครื่องวัดค่าใช้จ่าย (dsh-cost-meter)",
+        "tr": "Maliyet ölçer (dsh-cost-meter)",
+        "uk": "Облік витрат (dsh-cost-meter)",
+        "ur": "لاگت کا میٹر (dsh-cost-meter)",
+        "vi": "Theo dõi chi phí (dsh-cost-meter)",
+        "zh-tw": "費用計量 (dsh-cost-meter)",
         "zh": "费用计量 (dsh-cost-meter)"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 官网用量查询和本地 Credits 估算与火山方舟 Coding Plan 与 Agent Plan 独立额度、千问 Token Plan 阿里云 AccessKey 查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (over 1,000 provider and model entries with auto-matching), Coding Plan quota queries & display for multiple providers (including TokenPlus, OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, SCNet Token Plan console usage and local credit estimates and separate Volcano Ark Coding Plan and Agent Plan quotas, plus Qwen Token Plan via Alibaba Cloud AccessKey), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
+        "en": "Track tokens and costs per session, check provider balances and get alerts before peak and off-peak prices change.",
+        "ar": "مقياس التكلفة: إحصاءات الرموز والتكلفة لكل جلسة، مع أرصدة المزوّدين وتنبيهات أسعار الذروة وخارجها",
+        "bn": "খরচের হিসাব: সেশনভিত্তিক টোকেন ও খরচের পরিসংখ্যান, প্রোভাইডারদের ব্যালেন্স এবং পিক ও অফ-পিক দরের সতর্কতা",
+        "cs": "Sleduje spotřebu tokenů a náklady podle relace, zobrazuje zůstatky u poskytovatelů a upozorňuje na změny sazeb ve špičce a mimo ni.",
+        "de": "Erfasst Tokenverbrauch und Kosten pro Sitzung, zeigt das Guthaben der Anbieter und erinnert an Wechsel zwischen Haupt- und Nebenzeitpreisen",
+        "el": "Μέτρηση κόστους: στατιστικά token και κόστους ανά συνεδρία, υπόλοιπα παρόχων και ειδοποιήσεις τιμολόγησης εντός και εκτός αιχμής",
+        "es": "Medidor de costes: calcula los tokens y el coste por sesión, muestra los saldos de los proveedores y avisa de los cambios entre tarifas punta y valle.",
+        "fa": "هزینه‌سنج، آمار توکن و هزینهٔ هر نشست، نمایش موجودی ارائه‌دهندگان و هشدار تعرفه‌های اوج مصرف و کم‌باری",
+        "fr": "Suivi des coûts et des tokens par session, avec soldes des fournisseurs et alertes de changement de tarif entre heures pleines et heures creuses",
+        "he": "מד עלויות המציג צריכת טוקנים ועלות לכל שיחה, יתרות אצל ספקים שונים והתראות על תעריפי שיא ושפל",
+        "hi": "खर्च का हिसाब: हर सत्र के टोकन और खर्च के आँकड़े, अलग-अलग प्रदाताओं के बैलेंस और पीक व ऑफ़-पीक दरों के रिमाइंडर",
+        "hu": "Költségmérő a tokenhasználat és a költségek munkamenetenkénti követéséhez, szolgáltatói egyenlegekkel és díjváltási figyelmeztetésekkel",
+        "id": "Pengukur Biaya menghitung token dan biaya per sesi, menampilkan saldo tiap penyedia, dan mengingatkan saat tarif jam sibuk dan sepi berganti",
+        "it": "Monitoraggio dei costi e dei token per sessione, con saldi dei provider e avvisi sulle tariffe per fascia oraria",
+        "ja": "料金メーターはセッションごとにトークン数と料金を集計します。各プロバイダーの残高表示と時間帯別料金の切り替え通知にも対応しています",
+        "ko": "세션별 토큰 사용량과 비용을 집계하고 제공업체별 잔액 및 시간대별 요금 전환 알림을 제공합니다",
+        "ms": "Meter kos: Jejaki token dan kos mengikut sesi, semak baki setiap penyedia dan terima peringatan kadar puncak dan luar puncak.",
+        "nl": "Houd tokens en kosten per sessie bij, bekijk het saldo per aanbieder en ontvang meldingen over piek- en daltarieven.",
+        "pl": "Licznik kosztów pokazuje zużycie tokenów i koszty każdej sesji, salda u dostawców oraz przypomnienia o zmianach taryf w szczycie i poza nim.",
+        "pt": "Monitore tokens e custos por sessão, consulte o saldo de cada provedor e receba avisos sobre tarifas de pico e fora de pico.",
+        "ro": "Monitor de costuri: urmărește tokenurile și costurile pe sesiune, afișează soldurile furnizorilor și avertizează la schimbarea tarifelor orare",
+        "ru": "Учёт расходов: токены и стоимость по сессиям, балансы провайдеров и напоминания о пиковых и льготных тарифах",
+        "sv": "Kostnadsmätare som visar tokenförbrukning och kostnad per session, saldon hos olika leverantörer och påminnelser om hög- och lågtrafikpriser",
+        "th": "เครื่องวัดค่าใช้จ่าย สรุปโทเคนและค่าใช้จ่ายแยกตามเซสชัน พร้อมยอดคงเหลือของผู้ให้บริการแต่ละรายและการแจ้งเตือนราคาในและนอกช่วงพีก",
+        "tr": "Maliyet ölçer, oturum başına token kullanımını ve maliyeti izler, sağlayıcı bakiyelerini gösterir ve yoğun/düşük tarife geçişlerinde uyarır.",
+        "uk": "Облік витрат за сеансами з підрахунком токенів, балансами постачальників і нагадуваннями про пікові й позапікові тарифи",
+        "ur": "لاگت کا میٹر ہر سیشن کے ٹوکن اور لاگت کا حساب رکھتا ہے، مختلف فراہم کنندگان کا بیلنس دکھاتا ہے اور طلب کے لحاظ سے نرخ بدلنے کی یاد دہانی کراتا ہے۔",
+        "vi": "Thống kê token và chi phí theo phiên, hiển thị số dư của từng nhà cung cấp và nhắc khi giá chuyển giữa giờ cao điểm và thấp điểm",
+        "zh-tw": "費用計量：依對話統計 token 與成本，提供各供應商餘額及尖離峰計價提醒",
         "zh": "费用计量：按会话统计 token 与成本，含各厂商余额与峰谷计价提醒"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
@@ -1075,7 +1131,7 @@
           "billing",
           "budget",
           "i18n",
-          "bilingual",
+          "multilingual",
           "zh",
           "en",
           "language"
@@ -1087,6 +1143,24 @@
         "labels": []
       },
       "versions": [
+        {
+          "version": "1.9.140",
+          "publishTimestamp": 1798468884,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Han-1413141/dsh-cost-meter",
+            "commit": "1477cb6a8e13eeaf61011728222b71ec581b67ed"
+          }
+        },
+        {
+          "version": "1.9.139",
+          "publishTimestamp": 1798459957,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Han-1413141/dsh-cost-meter",
+            "commit": "b99cfd6fdf1b04474174e559acb6536890fe4e0a"
+          }
+        },
         {
           "version": "1.9.137",
           "publishTimestamp": 1798449138,
@@ -4317,12 +4391,24 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5809
+          "github_stars": 5818
         },
         "category": "essentials",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.101.3",
+          "publishTimestamp": 1798530690,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/bowenliang123/dsh-context",
+            "commit": "e2bcb390af34a375c0e459e5aa499907748b6977"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.101.2",
           "publishTimestamp": 1798443829,
@@ -6625,7 +6711,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5230
+          "github_stars": 5240
         },
         "category": "capabilities",
         "labels": [
@@ -7216,7 +7302,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1339
+          "github_stars": 1340
         },
         "category": "capabilities",
         "labels": [
@@ -7224,6 +7310,18 @@
         ]
       },
       "versions": [
+        {
+          "version": "3.8.2",
+          "publishTimestamp": 1798479744,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "d7dade9321a9ac6b889f017063b0cb6b073aa256"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
         {
           "version": "3.8.1",
           "publishTimestamp": 1798283255,
@@ -8101,7 +8199,7 @@
           "search"
         ],
         "sortKeys": {
-          "github_stars": 97
+          "github_stars": 98
         },
         "category": "capabilities",
         "labels": [
@@ -8603,8 +8701,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 76829,
-          "npm_weekly_downloads": 41030
+          "github_stars": 76993,
+          "npm_weekly_downloads": 39038
         },
         "category": "capabilities",
         "labels": [
@@ -8864,12 +8962,30 @@
           "security"
         ],
         "sortKeys": {
-          "github_stars": 2311
+          "github_stars": 2320
         },
         "category": "capabilities",
         "labels": []
       },
       "versions": [
+        {
+          "version": "2.12.7",
+          "publishTimestamp": 1798488567,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kenryu42/cc-safety-net",
+            "commit": "20f3dae871e00a1a30f405a7f502adeafef8190d"
+          }
+        },
+        {
+          "version": "2.12.6",
+          "publishTimestamp": 1798473717,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kenryu42/cc-safety-net",
+            "commit": "302e945462f8b024ba04a09791ccb09d39e52360"
+          }
+        },
         {
           "version": "2.12.5",
           "publishTimestamp": 1798389221,
@@ -10048,7 +10164,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5589
+          "github_stars": 5603
         },
         "category": "interface",
         "labels": []
@@ -10632,8 +10748,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10914,
-          "npm_weekly_downloads": 16874
+          "github_stars": 10923,
+          "npm_weekly_downloads": 17391
         },
         "category": "interface",
         "labels": []
@@ -10656,7 +10772,7 @@
           "architecture-diagram"
         ],
         "sortKeys": {
-          "github_stars": 114840
+          "github_stars": 115202
         },
         "category": "graphics",
         "labels": []
@@ -10664,11 +10780,11 @@
       "versions": [
         {
           "version": "1.3.0",
-          "publishTimestamp": 1798389455,
+          "publishTimestamp": 1798507814,
           "source": {
             "type": "git",
             "url": "https://github.com/tt-a1i/archify",
-            "commit": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87",
+            "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
             "path": "integrations/deepseek-harness"
           }
         }
@@ -10707,19 +10823,19 @@
           "母版"
         ],
         "sortKeys": {
-          "github_stars": 98
+          "github_stars": 97
         },
         "category": "interface",
         "labels": []
       },
       "versions": [
         {
-          "version": "1.3.5",
-          "publishTimestamp": 1798299703,
+          "version": "1.3.6",
+          "publishTimestamp": 1798475264,
           "source": {
             "type": "git",
             "url": "https://github.com/STARDUSTLC666/dsh-ppt",
-            "commit": "584b06617c33d1117f1ff3b1a860aa5b0c3d67f5"
+            "commit": "fd83c5a57c6f9cd9bd497806d03e01bbfbca15ab"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
@@ -11518,7 +11634,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1431
+          "github_stars": 1442
         },
         "category": "interface",
         "labels": []
@@ -11545,7 +11661,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 178
+          "npm_weekly_downloads": 189
         },
         "category": "development",
         "labels": []
@@ -11612,7 +11728,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1,
-          "npm_weekly_downloads": 37
+          "npm_weekly_downloads": 40
         },
         "category": "development",
         "labels": []
@@ -11720,7 +11836,7 @@
           "superpowers"
         ],
         "sortKeys": {
-          "github_stars": 180
+          "github_stars": 184
         },
         "category": "development",
         "labels": []
@@ -12019,7 +12135,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1,
-          "npm_weekly_downloads": 699
+          "npm_weekly_downloads": 869
         },
         "category": "development",
         "labels": []
@@ -12056,7 +12172,7 @@
           "perrylink"
         ],
         "sortKeys": {
-          "github_stars": 45
+          "github_stars": 46
         },
         "category": "development",
         "labels": []
@@ -12734,6 +12850,42 @@
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.46.3",
+          "publishTimestamp": 1798538067,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KannaKuron/dsh-ide-git",
+            "commit": "d9371d61fe82491a24aaa07883fd2f5b07900020"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.46.2",
+          "publishTimestamp": 1798537893,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KannaKuron/dsh-ide-git",
+            "commit": "8c081e2ecd9b6ebc34ef61f71081c1a5ed34cb95"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.46.1",
+          "publishTimestamp": 1798533942,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KannaKuron/dsh-ide-git",
+            "commit": "78b723c0b5a18d011a2b3136d324b6ca1155dd86"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
         {
           "version": "0.46.0",
           "publishTimestamp": 1798434480,
@@ -14695,15 +14847,71 @@
           "diff-review",
           "code-review",
           "diff-viewer",
-          "files"
+          "files",
+          "3d",
+          "glb",
+          "fbx",
+          "obj",
+          "mtl",
+          "audio",
+          "video",
+          "model-viewer"
         ],
         "sortKeys": {
-          "github_stars": 41
+          "github_stars": 42
         },
         "category": "development",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.60.0",
+          "publishTimestamp": 1798537152,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Lenonss/DSH_VsCodeMode",
+            "commit": "7aa2bc4d6cb4580c478ec7c5f443408196e441e9"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.59.0",
+          "publishTimestamp": 1798529123,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Lenonss/DSH_VsCodeMode",
+            "commit": "714ba05bda1498c6c9c0b0a3268f12d7fcf32b48"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.58.5",
+          "publishTimestamp": 1798517312,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Lenonss/DSH_VsCodeMode",
+            "commit": "0fefcdbe6ba84d16208cdda2ade00feaa6a3120d"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.58.4",
+          "publishTimestamp": 1798504960,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Lenonss/DSH_VsCodeMode",
+            "commit": "8565f6f74724dfcafb17645560bac46bffde33fe"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.58.3",
           "publishTimestamp": 1798453596,
@@ -16827,12 +17035,30 @@
           "unrestricted"
         ],
         "sortKeys": {
-          "github_stars": 22620
+          "github_stars": 22912
         },
         "category": "development",
         "labels": []
       },
       "versions": [
+        {
+          "version": "1.9.6",
+          "publishTimestamp": 1798473694,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "a5d1811237a7f30ea9f4c14f57f66b45fbdb4840"
+          }
+        },
+        {
+          "version": "1.9.5",
+          "publishTimestamp": 1798464102,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "f01db5270c8c762d594e1761c886d7f7e9d136dc"
+          }
+        },
         {
           "version": "1.9.4",
           "publishTimestamp": 1798415481,
@@ -18440,7 +18666,7 @@
           "scraping"
         ],
         "sortKeys": {
-          "github_stars": 11345
+          "github_stars": 11666
         },
         "category": "capabilities",
         "labels": []
@@ -18501,7 +18727,7 @@
           "agent-skill"
         ],
         "sortKeys": {
-          "github_stars": 41466
+          "github_stars": 41555
         },
         "category": "other",
         "labels": []
@@ -18570,7 +18796,7 @@
           "background"
         ],
         "sortKeys": {
-          "github_stars": 11253
+          "github_stars": 11409
         },
         "category": "fun",
         "labels": [
@@ -18867,7 +19093,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6607
+          "github_stars": 6619
         },
         "category": "capabilities",
         "labels": []
@@ -19203,7 +19429,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3499
+          "github_stars": 3508
         },
         "category": "development",
         "labels": []
@@ -19752,8 +19978,8 @@
           "supermemory"
         ],
         "sortKeys": {
-          "github_stars": 1367,
-          "npm_weekly_downloads": 50330
+          "github_stars": 1378,
+          "npm_weekly_downloads": 57323
         },
         "category": "capabilities",
         "labels": [
@@ -19761,6 +19987,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.9",
+          "publishTimestamp": 1798483220,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1"
+          }
+        },
         {
           "version": "1.0.8",
           "publishTimestamp": 1798379043,
@@ -21007,7 +21243,7 @@
           "deepseek-harness"
         ],
         "sortKeys": {
-          "github_stars": 1128
+          "github_stars": 1129
         },
         "category": "capabilities",
         "labels": [
@@ -21858,7 +22094,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 1039,
-          "npm_weekly_downloads": 835
+          "npm_weekly_downloads": 849
         },
         "category": "capabilities",
         "labels": []
@@ -21905,7 +22141,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 708
+          "github_stars": 710
         },
         "category": "development",
         "labels": []
@@ -23789,7 +24025,7 @@
           "im"
         ],
         "sortKeys": {
-          "github_stars": 702
+          "github_stars": 704
         },
         "category": "capabilities",
         "labels": []
@@ -23931,7 +24167,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 25
+          "npm_weekly_downloads": 27
         },
         "category": "graphics",
         "labels": []
@@ -23972,7 +24208,7 @@
         ],
         "sortKeys": {
           "github_stars": 4,
-          "npm_weekly_downloads": 353
+          "npm_weekly_downloads": 344
         },
         "category": "graphics",
         "labels": []
@@ -24040,8 +24276,8 @@
           "ai-video"
         ],
         "sortKeys": {
-          "github_stars": 1258,
-          "npm_weekly_downloads": 5220
+          "github_stars": 1275,
+          "npm_weekly_downloads": 5998
         },
         "category": "graphics",
         "labels": []
@@ -24393,7 +24629,7 @@
         ],
         "sortKeys": {
           "github_stars": 23,
-          "npm_weekly_downloads": 402
+          "npm_weekly_downloads": 366
         },
         "category": "graphics",
         "labels": []
@@ -24549,7 +24785,7 @@
         ],
         "sortKeys": {
           "github_stars": 26,
-          "npm_weekly_downloads": 2978
+          "npm_weekly_downloads": 2569
         },
         "category": "graphics",
         "labels": []
@@ -24708,7 +24944,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 255
+          "npm_weekly_downloads": 225
         },
         "category": "graphics",
         "labels": []
@@ -24853,7 +25089,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 2,
-          "npm_weekly_downloads": 230
+          "npm_weekly_downloads": 232
         },
         "category": "graphics",
         "labels": []
@@ -24890,7 +25126,7 @@
         ],
         "sortKeys": {
           "github_stars": 15,
-          "npm_weekly_downloads": 2774
+          "npm_weekly_downloads": 2498
         },
         "category": "graphics",
         "labels": []
@@ -25319,7 +25555,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 222
+          "npm_weekly_downloads": 217
         },
         "category": "graphics",
         "labels": [
@@ -25398,13 +25634,20 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 2242,
-          "npm_weekly_downloads": 58879
+          "github_stars": 2249,
+          "npm_weekly_downloads": 63200
         },
         "category": "graphics",
         "labels": []
       },
       "versions": [
+        {
+          "version": "0.15.1",
+          "publishTimestamp": 1798475281,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "0.15.0",
           "publishTimestamp": 1798297858,
@@ -25972,7 +26215,7 @@
         ],
         "sortKeys": {
           "github_stars": 3,
-          "npm_weekly_downloads": 1017
+          "npm_weekly_downloads": 1051
         },
         "category": "token",
         "labels": [
@@ -27913,7 +28156,7 @@
       "metadata": {
         "sortKeys": {
           "github_stars": 19,
-          "npm_weekly_downloads": 55062
+          "npm_weekly_downloads": 41079
         },
         "category": "token",
         "labels": [
@@ -28136,7 +28379,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 294
+          "npm_weekly_downloads": 280
         },
         "category": "token",
         "labels": [
@@ -28162,8 +28405,8 @@
           "compaction"
         ],
         "sortKeys": {
-          "github_stars": 600,
-          "npm_weekly_downloads": 9849
+          "github_stars": 604,
+          "npm_weekly_downloads": 11694
         },
         "category": "token",
         "labels": [
@@ -28570,8 +28813,8 @@
           "conversation-history"
         ],
         "sortKeys": {
-          "github_stars": 175,
-          "npm_weekly_downloads": 3889
+          "github_stars": 176,
+          "npm_weekly_downloads": 3836
         },
         "category": "token",
         "labels": [
@@ -29049,7 +29292,7 @@
           "compaction"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 795
+          "npm_weekly_downloads": 820
         },
         "category": "token",
         "labels": [
@@ -29377,7 +29620,7 @@
         ],
         "sortKeys": {
           "github_stars": 3,
-          "npm_weekly_downloads": 2008
+          "npm_weekly_downloads": 2732
         },
         "category": "token",
         "labels": [
@@ -29385,6 +29628,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1798526557,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+          }
+        },
         {
           "version": "1.1.2",
           "publishTimestamp": 1798433093,
@@ -29547,7 +29800,7 @@
         ],
         "sortKeys": {
           "github_stars": 7,
-          "npm_weekly_downloads": 222
+          "npm_weekly_downloads": 219
         },
         "category": "token",
         "labels": [
@@ -29623,7 +29876,7 @@
         ],
         "sortKeys": {
           "github_stars": 2,
-          "npm_weekly_downloads": 245
+          "npm_weekly_downloads": 241
         },
         "category": "token",
         "labels": [
@@ -29761,7 +30014,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 167
+          "npm_weekly_downloads": 166
         },
         "category": "token",
         "labels": [
@@ -30021,7 +30274,7 @@
         ],
         "sortKeys": {
           "github_stars": 25,
-          "npm_weekly_downloads": 64
+          "npm_weekly_downloads": 62
         },
         "category": "token",
         "labels": [
@@ -30169,7 +30422,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 920
+          "npm_weekly_downloads": 432
         },
         "category": "token",
         "labels": [
@@ -30233,7 +30486,7 @@
         ],
         "sortKeys": {
           "github_stars": 0,
-          "npm_weekly_downloads": 203
+          "npm_weekly_downloads": 194
         },
         "category": "token",
         "labels": [
@@ -30295,7 +30548,7 @@
         ],
         "sortKeys": {
           "github_stars": 12,
-          "npm_weekly_downloads": 157
+          "npm_weekly_downloads": 148
         },
         "category": "token",
         "labels": [
@@ -30409,8 +30662,8 @@
           "claude-code"
         ],
         "sortKeys": {
-          "github_stars": 142,
-          "npm_weekly_downloads": 3331
+          "github_stars": 147,
+          "npm_weekly_downloads": 3385
         },
         "category": "token",
         "labels": [
@@ -30771,12 +31024,12 @@
       },
       "versions": [
         {
-          "version": "0.6.3",
-          "publishTimestamp": 1798357674,
+          "version": "0.6.4",
+          "publishTimestamp": 1798475318,
           "source": {
             "type": "git",
             "url": "https://github.com/STARDUSTLC666/dsh-blender-studio",
-            "commit": "b8e51345aca26212214a05d7ad07a17ee4234e6c"
+            "commit": "64d3f7da61e1f82d56f8e20f1a96101fd9061192"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
@@ -31424,7 +31677,7 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 1198
+          "github_stars": 1203
         },
         "category": "modeling",
         "labels": []
@@ -31826,7 +32079,7 @@
           "react"
         ],
         "sortKeys": {
-          "github_stars": 7469
+          "github_stars": 7488
         },
         "category": "fun",
         "labels": []
@@ -32411,7 +32664,7 @@
           "widget"
         ],
         "sortKeys": {
-          "github_stars": 7774
+          "github_stars": 7789
         },
         "category": "fun",
         "labels": []
@@ -32719,7 +32972,7 @@
           "status-card"
         ],
         "sortKeys": {
-          "github_stars": 95
+          "github_stars": 96
         },
         "category": "fun",
         "labels": []
@@ -33316,7 +33569,7 @@
           "sticker"
         ],
         "sortKeys": {
-          "github_stars": 633
+          "github_stars": 636
         },
         "category": "fun",
         "labels": []
@@ -33364,7 +33617,7 @@
           "editorial"
         ],
         "sortKeys": {
-          "github_stars": 939
+          "github_stars": 943
         },
         "category": "fun",
         "labels": []
